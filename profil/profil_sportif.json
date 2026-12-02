@@ -1,0 +1,236 @@
+{
+  "periode": {
+    "debut": "2024-12-09",
+    "fin": "2026-11-02",
+    "activites": 302,
+    "jours_depuis_derniere_activite": 30
+  },
+  "repartition_temps_pct": {
+    "cycling": 74.0,
+    "running": 22.0,
+    "swimming": 3.0,
+    "walking": 1.0
+  },
+  "regularite": {
+    "semaines_total": 100,
+    "semaines_actives_pct": 95.0,
+    "seances_par_semaine": 3.02,
+    "heures_par_semaine": 3.47,
+    "12_derniers_mois": {
+      "seances_par_semaine": 3.34,
+      "heures_par_semaine": 3.96,
+      "semaines_actives_pct": 100.0
+    },
+    "plus_long_arret_jours": 14,
+    "forme_recente": {
+      "8_dernieres_semaines_h_par_sem": 3.8,
+      "26_semaines_precedentes_h_par_sem": 4.16
+    }
+  },
+  "course": {
+    "sorties": 76,
+    "sorties_saisie_manuelle_probable": 29,
+    "km_total": 745.0,
+    "allure_moyenne": "6:18/km",
+    "meilleures_allures": {
+      "5-10km": {
+        "date": "2026-05-29",
+        "km": 6.1,
+        "allure": "4:55/km",
+        "duree_min": 30.0
+      },
+      "10-15km": {
+        "date": "2025-11-03",
+        "km": 10.2,
+        "allure": "5:34/km",
+        "duree_min": 57.0
+      },
+      "15-25km": {
+        "date": "2026-04-25",
+        "km": 21.2,
+        "allure": "4:57/km",
+        "duree_min": 105.0
+      },
+      ">=25km": {
+        "date": "2026-11-02",
+        "km": 26.5,
+        "allure": "6:04/km",
+        "duree_min": 161.0
+      }
+    },
+    "plus_longue": {
+      "date": "2026-05-31",
+      "km": 27.5,
+      "denivele_m": 1013.0
+    },
+    "par_trimestre": {
+      "2025Q1": {
+        "sorties": 2,
+        "km": 26.0,
+        "allure_mediane": "6:00/km",
+        "sortie_max_km": 21.2
+      },
+      "2025Q2": {
+        "sorties": 10,
+        "km": 95.0,
+        "allure_mediane": "5:59/km",
+        "sortie_max_km": 21.5
+      },
+      "2025Q3": {
+        "sorties": 2,
+        "km": 15.0,
+        "allure_mediane": "6:22/km",
+        "sortie_max_km": 10.0
+      },
+      "2025Q4": {
+        "sorties": 6,
+        "km": 62.0,
+        "allure_mediane": "5:54/km",
+        "sortie_max_km": 15.8
+      },
+      "2026Q1": {
+        "sorties": 6,
+        "km": 83.0,
+        "allure_mediane": "6:24/km",
+        "sortie_max_km": 21.4
+      },
+      "2026Q2": {
+        "sorties": 12,
+        "km": 166.0,
+        "allure_mediane": "6:01/km",
+        "sortie_max_km": 27.5
+      },
+      "2026Q3": {
+        "sorties": 4,
+        "km": 37.0,
+        "allure_mediane": "6:03/km",
+        "sortie_max_km": 13.6
+      },
+      "2026Q4": {
+        "sorties": 5,
+        "km": 96.0,
+        "allure_mediane": "6:04/km",
+        "sortie_max_km": 26.5
+      }
+    }
+  },
+  "velo": {
+    "sorties": 199,
+    "km_total": 6389.0,
+    "heures_total": 258.0,
+    "denivele_total_m": 85475.0,
+    "12_derniers_mois": {
+      "sorties": 114,
+      "km": 3719.0,
+      "denivele_m": 53183.0,
+      "vitesse_mediane_kmh": 28.6
+    },
+    "plus_longue": {
+      "date": "2026-10-22",
+      "km": 122.7,
+      "denivele_m": 1554.0
+    },
+    "plus_gros_denivele": {
+      "date": "2025-07-18",
+      "km": 85.8,
+      "denivele_m": 2985.0
+    },
+    "par_trimestre": {
+      "2025Q1": {
+        "sorties": 15,
+        "km": 569.0,
+        "vitesse_mediane_kmh": 28.8,
+        "sortie_mediane_km": 39.1,
+        "denivele_median_m": 252.0,
+        "meilleure_puissance_20min_w": 132.0
+      },
+      "2025Q2": {
+        "sorties": 27,
+        "km": 705.0,
+        "vitesse_mediane_kmh": 27.8,
+        "sortie_mediane_km": 17.0,
+        "denivele_median_m": 177.0,
+        "meilleure_puissance_20min_w": 165.0
+      },
+      "2025Q3": {
+        "sorties": 37,
+        "km": 1232.0,
+        "vitesse_mediane_kmh": 26.6,
+        "sortie_mediane_km": 29.7,
+        "denivele_median_m": 243.0,
+        "meilleure_puissance_20min_w": 186.0
+      },
+      "2025Q4": {
+        "sorties": 16,
+        "km": 584.0,
+        "vitesse_mediane_kmh": 25.7,
+        "sortie_mediane_km": 38.6,
+        "denivele_median_m": 306.0,
+        "meilleure_puissance_20min_w": 164.0
+      },
+      "2026Q1": {
+        "sorties": 39,
+        "km": 851.0,
+        "vitesse_mediane_kmh": 27.5,
+        "sortie_mediane_km": 17.9,
+        "denivele_median_m": 170.0,
+        "meilleure_puissance_20min_w": 254.0
+      },
+      "2026Q2": {
+        "sorties": 29,
+        "km": 1050.0,
+        "vitesse_mediane_kmh": 30.1,
+        "sortie_mediane_km": 29.0,
+        "denivele_median_m": 311.0,
+        "meilleure_puissance_20min_w": 217.0
+      },
+      "2026Q3": {
+        "sorties": 28,
+        "km": 1078.0,
+        "vitesse_mediane_kmh": 29.6,
+        "sortie_mediane_km": 41.9,
+        "denivele_median_m": 449.0,
+        "meilleure_puissance_20min_w": 179.0
+      },
+      "2026Q4": {
+        "sorties": 7,
+        "km": 310.0,
+        "vitesse_mediane_kmh": 28.1,
+        "sortie_mediane_km": 24.9,
+        "denivele_median_m": 397.0,
+        "meilleure_puissance_20min_w": 221.0
+      }
+    },
+    "puissance": {
+      "sorties_avec_puissance": 148,
+      "meilleures_12_mois_w": {
+        "p5s": 627.0,
+        "p1m": 339.0,
+        "p5m": 287.0,
+        "p20m": 254.0,
+        "p60m": 223.0
+      },
+      "meilleures_3_x_20min_w": [
+        254.0,
+        229.0,
+        224.0
+      ],
+      "seuil_estime_w": 218.0,
+      "seuil_methode": "95 % de la médiane des 3 meilleures puissances sur 20 min (12 derniers mois)",
+      "avertissement": "Estimation indicative : pas de poids dans les données (W/kg impossible) ; le pic de 254 W sur 20 min vient d'une seule sortie."
+    }
+  },
+  "natation": {
+    "seances": 24,
+    "km_total": 26.6,
+    "seance_moyenne_m": 1108.0,
+    "seance_max_m": 2025.0,
+    "allure_mediane_100m": "2:14",
+    "derniere_seance": "2026-07-18"
+  },
+  "donnees_manquantes": [
+    "Aucune fréquence cardiaque enregistrée (zones, charge et récupération non calculables).",
+    "Poids et taille inconnus (pas de W/kg).",
+    "Pas d'objectif ni de contraintes (blessures, disponibilité) fournis."
+  ]
+}
