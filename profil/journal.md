@@ -10,3 +10,14 @@ Notes données par l'utilisateur dans la conversation (nouvelles sorties, ressen
 - 2026-12-07 : sortie vélo le matin (Uzès), départ 7 h 26 : 34,13 km en 1 h 10 min 43 s (durée de déplacement), 416 m D+, vitesse moyenne 29,0 km/h, puissance moyenne 76 W, 973 kcal, Garmin Edge 530 (d'après capture Strava, FC non affichée ; puissance moyenne peu cohérente, possible problème de capteur).
 - 2026-12-07 : sortie vélo le midi (Alès), départ 11 h 41 : 34,13 km en 1 h 08 min 39 s (durée de déplacement), 383 m D+, vitesse moyenne 29,8 km/h, puissance moyenne 128 W, 621 kcal, Garmin Edge 530 (d'après capture Strava, FC non affichée).
 - 2026-12-09 : ressenti donné par l'utilisateur : lors de l'enchaînement de 3 jours (5, 6 et 7 déc.), légère douleur à l'effort au genou gauche le 3e jour ; la douleur s'est arrêtée, aucun autre signe les autres jours.
+- 2026-11-07 : sortie vélo le matin (Uzès), départ 7 h 58 : 43,94 km en 1 h 30 min, 543 m D+, Garmin Edge 530 (d'après capture Strava, ajoutée le 2026-12-09).
+- 2026-11-12 : course à pied l'après-midi, départ 13 h 16 : 10,00 km en 50 min 14 s, allure 5:01/km (d'après capture Strava, ajoutée le 2026-12-09).
+- 2026-11-13 : sortie vélo l'après-midi (Uzès), départ 13 h 39 : 44,01 km en 1 h 34 min, 559 m D+, Garmin Edge 530 (d'après capture Strava, ajoutée le 2026-12-09).
+- 2026-11-15 : course à pied le matin, départ 7 h 56 : 5,00 km en 23 min 20 s, allure 4:40/km (d'après capture Strava, ajoutée le 2026-12-09).
+- 2026-11-17 : sortie vélo l'après-midi (Uzès), départ 13 h 31 : 44,82 km en 1 h 42 min, 680 m D+, Garmin Edge 530 (d'après capture Strava, ajoutée le 2026-12-09).
+- 2026-11-21 : course à pied en soirée, départ 18 h 18 : 5,10 km en 24 min 1 s, allure 4:43/km (d'après capture Strava, ajoutée le 2026-12-09).
+- 2026-11-23 : sortie vélo le matin (Uzès), départ 8 h 44 : 97,30 km en 3 h 41 min, 1 439 m D+, Garmin Edge 530 (d'après capture Strava, ajoutée le 2026-12-09).
+- 2026-11-26 : sortie vélo le matin (Uzès), départ 8 h 52 : 60,55 km en 2 h 9 min, 779 m D+, Garmin Edge 530 (d'après capture Strava, ajoutée le 2026-12-09).
+- 2026-11-27 : course à pied le matin (Uzès), départ 9 h 38 : 13,01 km en 1 h 16 min, allure 5:53/km, Garmin vívoactive 5 (d'après capture Strava, ajoutée le 2026-12-09).
+- 2026-11-29 : course à pied le matin, départ 8 h 38 : 5,00 km en 21 min 46 s, allure 4:21/km (d'après capture Strava, ajoutée le 2026-12-09).
+- 2026-12-09 : l'utilisateur précise qu'il n'y a pas eu 5 semaines sans activité en novembre : activités de novembre manquantes ajoutées ci-dessus ; le dépôt (activites.csv) s'arrêtait au 2 novembre.
