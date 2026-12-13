@@ -28,3 +28,5 @@ Notes données par l'utilisateur dans la conversation (nouvelles sorties, ressen
 - 2026-12-13 : fatigue donnée par l'utilisateur : 5/10, fatigue normale.
 - 2026-12-13 : trail 42 km confirmé le 22 mai 2027. Voir `objectifs.md`.
 - 2026-12-13 : demande qu'à chaque bilan (mercredi et dimanche) on lui demande d'abord fatigue, douleurs et activités à pousser, puis qu'on attende sa réponse avant de faire le bilan.
+- 2026-12-13 : l'utilisateur indique avoir déjà couru un semi-marathon en 1 h 44 (date non précisée), représentatif du rythme qu'il tient généralement.
+- 2026-12-13 : objectif marathon (13 mars 2027) : 4 h 30, couru avec sa femme qui court moins vite. Voir `objectifs.md`.
