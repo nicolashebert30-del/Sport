@@ -22,3 +22,6 @@ Notes données par l'utilisateur dans la conversation (nouvelles sorties, ressen
 - 2026-11-29 : course à pied le matin, départ 8 h 38 : 5,00 km en 21 min 46 s, allure 4:21/km (d'après capture Strava, ajoutée le 2026-12-09).
 - 2026-12-09 : l'utilisateur précise qu'il n'y a pas eu 5 semaines sans activité en novembre : activités de novembre manquantes ajoutées ci-dessus ; le dépôt (activites.csv) s'arrêtait au 2 novembre.
 - 2026-12-09 : ressenti donné par l'utilisateur : aucune gêne aux genoux depuis deux jours ; il pense que toutes ses activités sont maintenant dans le dépôt.
+- 2026-12-11 : course à pied l'après-midi, départ 14 h 57 : 12,00 km en 58 min 10 s (durée de déplacement), allure 4:51/km, 903 kcal, Decathlon Race 500 (d'après capture Strava, dénivelé et FC non affichés).
+- 2026-12-13 : sortie vélo le matin (Uzès), départ 10 h 15 : 30,27 km en 57 min 44 s, 243 m D+, Garmin Edge 530 (d'après capture Strava, puissance et FC non affichées).
+- 2026-12-13 : ressenti donné par l'utilisateur : pas de douleur particulière pour le moment ; ses semaines sont aléatoires.
