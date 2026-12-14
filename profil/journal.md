@@ -31,3 +31,4 @@ Notes données par l'utilisateur dans la conversation (nouvelles sorties, ressen
 - 2026-12-13 : l'utilisateur indique avoir déjà couru un semi-marathon en 1 h 44 (date non précisée), représentatif du rythme qu'il tient généralement.
 - 2026-12-13 : objectif marathon (13 mars 2027) : 4 h 30, couru avec sa femme qui court moins vite. Voir `objectifs.md`.
 - 2026-12-13 : l'utilisateur précise que son point faible est le temps disponible ; à l'entraînement, sa vitesse lui permet de faire de la distance.
+- 2026-12-14 : course à pied l'après-midi (Uzès), départ 14 h 15 : 21,13 km en 1 h 48 min 51 s (durée de déplacement), allure 5:09/km, 91 m D+, 1 510 kcal, cadence 170, Garmin vívoactive 5 (d'après capture Strava, FC non affichée).
