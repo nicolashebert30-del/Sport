@@ -33,3 +33,6 @@ Notes données par l'utilisateur dans la conversation (nouvelles sorties, ressen
 - 2026-12-13 : l'utilisateur précise que son point faible est le temps disponible ; à l'entraînement, sa vitesse lui permet de faire de la distance.
 - 2026-12-14 : course à pied l'après-midi (Uzès), départ 14 h 15 : 21,13 km en 1 h 48 min 51 s (durée de déplacement), allure 5:09/km, 91 m D+, 1 510 kcal, cadence 170, Garmin vívoactive 5 (d'après capture Strava, FC non affichée).
 - 2026-12-14 : ressenti donné par l'utilisateur : légère douleur au genou droit ce soir après la course.
+- 2026-12-16 : ressenti donné par l'utilisateur : douleurs RAS (rien à signaler).
+- 2026-12-16 : fatigue donnée par l'utilisateur : « fatigué, on est bon » (pas de note sur 10 donnée).
+- 2026-12-16 : l'utilisateur confirme aucune autre activité depuis la course de lundi 14 déc.
