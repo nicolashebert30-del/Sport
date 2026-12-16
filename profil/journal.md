@@ -36,3 +36,4 @@ Notes données par l'utilisateur dans la conversation (nouvelles sorties, ressen
 - 2026-12-16 : ressenti donné par l'utilisateur : douleurs RAS (rien à signaler).
 - 2026-12-16 : fatigue donnée par l'utilisateur : « fatigué, on est bon » (pas de note sur 10 donnée).
 - 2026-12-16 : l'utilisateur confirme aucune autre activité depuis la course de lundi 14 déc.
+- 2026-12-16 : fatigue donnée par l'utilisateur : 2/10 (précise la ligne précédente).
