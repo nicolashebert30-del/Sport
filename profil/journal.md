@@ -38,3 +38,4 @@ Notes données par l'utilisateur dans la conversation (nouvelles sorties, ressen
 - 2026-12-16 : l'utilisateur confirme aucune autre activité depuis la course de lundi 14 déc.
 - 2026-12-16 : fatigue donnée par l'utilisateur : 2/10 (précise la ligne précédente).
 - 2026-12-20 : course à pied l'après-midi (Uzès), départ 14 h 20 : 10,00 km en 53 min 28 s (durée de déplacement), allure 5:21/km, 71 m D+, 704 kcal, cadence 168, Garmin vívoactive 5 (d'après capture Strava, FC non affichée).
+- 2026-12-20 : ressenti donné par l'utilisateur : pas de fatigue, pas de douleur (genoux compris) ; aucune autre activité depuis le 14 décembre.
