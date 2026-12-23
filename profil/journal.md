@@ -41,3 +41,7 @@ Notes données par l'utilisateur dans la conversation (nouvelles sorties, ressen
 - 2026-12-20 : ressenti donné par l'utilisateur : pas de fatigue, pas de douleur (genoux compris) ; aucune autre activité depuis le 14 décembre.
 - 2026-12-17 : course à pied l'après-midi, départ 14 h 48 : 12,10 km en 58 min 30 s (durée de déplacement), allure 4:50/km, 907 kcal, Decathlon Race 500 (d'après capture Strava, ajoutée le 2026-12-20 ; dénivelé et FC non affichés).
 - 2026-12-20 : l'utilisateur privilégie la course à pied au vélo depuis le 14 déc. et veut garder du volume en course pendant environ 15 jours pour évaluer la charge sur ses articulations, qu'il pense être sa plus grosse faiblesse ; il se juge physiquement et physiologiquement capable de réaliser ses objectifs.
+- 2026-12-21 : sortie vélo l'après-midi (Uzès), départ 14 h 35 : 44,01 km en 1 h 30 min 28 s (durée de déplacement), 538 m D+, vitesse moyenne 29,2 km/h, puissance moyenne 136 W, 878 kcal, Garmin Edge 530 (d'après capture Strava, ajoutée le 2026-12-23 ; FC non affichée).
+- 2026-12-23 : course à pied l'après-midi (Uzès), départ 13 h 24 : 25,25 km en 2 h 22 min 29 s (durée de déplacement), allure 5:39/km, 325 m D+, FC moyenne 172 bpm (de 148 à 184 bpm selon les km), 1 870 kcal, Garmin vívoactive 5 (d'après captures Strava).
+- 2026-12-23 : ressenti donné par l'utilisateur : pas de douleur particulière malgré une sortie assez longue.
+- 2026-12-23 : fatigue donnée par l'utilisateur : 3/10.
