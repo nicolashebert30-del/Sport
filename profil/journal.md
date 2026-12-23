@@ -46,3 +46,4 @@ Notes données par l'utilisateur dans la conversation (nouvelles sorties, ressen
 - 2026-12-23 : ressenti donné par l'utilisateur : pas de douleur particulière malgré une sortie assez longue.
 - 2026-12-23 : fatigue donnée par l'utilisateur : 3/10.
 - 2026-12-23 : FC max donnée par l'utilisateur : pics habituels de 189 à 192 bpm en sortie ; pics plus hauts (198 à 202 bpm, plusieurs enregistrements depuis qu'il court) seulement lors de gros rythmes ponctuels.
+- 2026-12-14 : précisions sur le semi du 14 déc. (Uzès, 21,13 km, allure 5:09/km), ajoutées le 2026-12-23 d'après capture Garmin Connect : FC moyenne 177 bpm, FC max 191 bpm, cadence moyenne 170 ppm (max 177), foulée moyenne 1,14 m, 93 m D+ (90 m de descente), effet d'entraînement principal : VO2 max (aérobie élevée).
