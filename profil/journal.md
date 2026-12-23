@@ -45,3 +45,4 @@ Notes données par l'utilisateur dans la conversation (nouvelles sorties, ressen
 - 2026-12-23 : course à pied l'après-midi (Uzès), départ 13 h 24 : 25,25 km en 2 h 22 min 29 s (durée de déplacement), allure 5:39/km, 325 m D+, FC moyenne 172 bpm (de 148 à 184 bpm selon les km), 1 870 kcal, Garmin vívoactive 5 (d'après captures Strava).
 - 2026-12-23 : ressenti donné par l'utilisateur : pas de douleur particulière malgré une sortie assez longue.
 - 2026-12-23 : fatigue donnée par l'utilisateur : 3/10.
+- 2026-12-23 : FC max donnée par l'utilisateur : pics habituels de 189 à 192 bpm en sortie ; pics plus hauts (198 à 202 bpm, plusieurs enregistrements depuis qu'il court) seulement lors de gros rythmes ponctuels.
